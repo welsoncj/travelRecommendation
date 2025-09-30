@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Guru - Recomendações de Viagem</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link rel="preconnect" href="https://img.icons8.com" crossorigin>
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">
+      <img src="https://img.icons8.com/fluency/48/airplane-take-off.png" alt="Logo Travel Guru" />
+      <a class="site-name" href="./travel_recommendation.html">Travel Guru</a>
+    </div>
+    <nav class="menu">
+      <a href="./travel_recommendation.html">Início</a>
+      <a href="./about.html">Sobre nós</a>
+      <a href="./contact.html">Contato</a>
+    </nav>
+    <div class="search-group">
+      <input id="searchInput" type="text" placeholder="Buscar: praia, templo, país..." aria-label="Buscar recomendações" />
+      <button id="searchBtn">Pesquisar</button>
+      <button id="clearBtn" class="secondary">Limpar</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" role="banner" aria-label="Destaque">
+      <div class="hero-overlay">
+        <h1>Encontre o seu próximo destino</h1>
+        <p>Descubra praias, templos e países incríveis com recomendações selecionadas.</p>
+        <div class="social">
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://twitter.com" target="_blank" rel="noopener">X/Twitter</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="results" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Travel Guru</p>
+  </footer>
+
+  <script src="./app.js"></script>
+  <script>
+    // Acessibilidade: permitir Enter para pesquisar
+    document.addEventListener('DOMContentLoaded', () => {
+      const input = document.getElementById('searchInput');
+      input && input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          const btn = document.getElementById('searchBtn');
+          btn && btn.click();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
