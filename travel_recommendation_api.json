@@ -1,81 +1,71 @@
 {
-    "countries": [
-      {
-        "id": 1,
-        "name": "Australia",
-        "cities": [
-          {
-            "name": "Sydney, Australia",
-            "imageUrl": "enter_your_image_for_sydney.jpg",
-            "description": "A vibrant city known for its iconic landmarks like the Sydney Opera House and Sydney Harbour Bridge."
-          },
-          {
-            "name": "Melbourne, Australia",
-            "imageUrl": "enter_your_image_for_melbourne.jpg",
-            "description": "A cultural hub famous for its art, food, and diverse neighborhoods."
-          }
-        ]
-      },
-      {
-        "id": 2,
-        "name": "Japan",
-        "cities": [
-          {
-            "name": "Tokyo, Japan",
-            "imageUrl": "enter_your_image_for_tokyo.jpg",
-            "description": "A bustling metropolis blending tradition and modernity, famous for its cherry blossoms and rich culture."
-          },
-          {
-            "name": "Kyoto, Japan",
-            "imageUrl": "enter_your_image_for_kyoto.jpg",
-            "description": "Known for its historic temples, gardens, and traditional tea houses."
-          }
-        ]
-      },
-      {
-        "id": 3,
-        "name": "Brazil",
-        "cities": [
-          {
-            "name": "Rio de Janeiro, Brazil",
-            "imageUrl": "enter_your_image_for_rio.jpg",
-            "description": "A lively city known for its stunning beaches, vibrant carnival celebrations, and iconic landmarks."
-          },
-          {
-            "name": "São Paulo, Brazil",
-            "imageUrl": "enter_your_image_for_sao-paulo.jpg",
-            "description": "The financial hub with diverse culture, arts, and a vibrant nightlife."
-          }
-        ]
-      }
-    ],
-    "temples": [
-      {
-        "id": 1,
-        "name": "Angkor Wat, Cambodia",
-        "imageUrl": "enter_your_image_for_angkor-wat.jpg",
-        "description": "A UNESCO World Heritage site and the largest religious monument in the world."
-      },
-      {
-        "id": 2,
-        "name": "Taj Mahal, India",
-        "imageUrl": "enter_your_image_for_taj-mahal.jpg",
-        "description": "An iconic symbol of love and a masterpiece of Mughal architecture."
-      }
-    ],
-    "beaches": [
-      {
-        "id": 1,
-        "name": "Bora Bora, French Polynesia",
-        "imageUrl": "enter_your_image_for_bora-bora.jpg",
-        "description": "An island known for its stunning turquoise waters and luxurious overwater bungalows."
-      },
-      {
-        "id": 2,
-        "name": "Copacabana Beach, Brazil",
-        "imageUrl": "enter_your_image_for_copacabana.jpg",
-        "description": "A famous beach in Rio de Janeiro, Brazil, with a vibrant atmosphere and scenic views."
-      }
-    ]
-  }
+  "beaches": [
+    {
+      "name": "Praia de Copacabana, Rio de Janeiro",
+      "imageUrl": "https://images.unsplash.com/photo-1552083375-1447ce886485?q=80&w=1600&auto=format&fit=crop",
+      "description": "Areia branca, calçadão icônico e muita energia carioca."
+    },
+    {
+      "name": "Praia de Ipanema, Rio de Janeiro",
+      "imageUrl": "https://images.unsplash.com/photo-1535914254981-b5012eebbd15?q=80&w=1600&auto=format&fit=crop",
+      "description": "Pôr do sol inesquecível e ótimas ondas para surf."
+    },
+    {
+      "name": "Whitehaven Beach, Austrália",
+      "imageUrl": "https://images.unsplash.com/photo-1526481280698-8fcc13fd9b87?q=80&w=1600&auto=format&fit=crop",
+      "description": "Areia de sílica puríssima e mar turquesa hipnotizante."
+    }
+  ],
+  "temples": [
+    {
+      "name": "Senso-ji, Tóquio (Japão)",
+      "imageUrl": "https://images.unsplash.com/photo-1503891450247-ee5f8ec46dc3?q=80&w=1600&auto=format&fit=crop",
+      "description": "O templo budista mais antigo de Tóquio, repleto de cultura e história."
+    },
+    {
+      "name": "Pura Besakih, Bali (Indonésia)",
+      "imageUrl": "https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=1600&auto=format&fit=crop",
+      "description": "O 'Templo Mãe de Bali', localizado nas encostas do Monte Agung."
+    },
+    {
+      "name": "Wat Arun, Bangkok (Tailândia)",
+      "imageUrl": "https://images.unsplash.com/photo-1504439904031-93ded9f93e3f?q=80&w=1600&auto=format&fit=crop",
+      "description": "O Templo do Amanhecer, famoso por sua torre central ornamentada."
+    }
+  ],
+  "countries": [
+    {
+      "name": "Brasil",
+      "timeZone": "America/Sao_Paulo",
+      "cities": [
+        {
+          "name": "Rio de Janeiro",
+          "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1600&auto=format&fit=crop",
+          "description": "Cristo Redentor, Pão de Açúcar e praias famosas mundialmente."
+        },
+        {
+          "name": "Salvador",
+          "imageUrl": "https://images.unsplash.com/photo-1625164972881-2b2580c70a6a?q=80&w=1600&auto=format&fit=crop",
+          "description": "Centro histórico do Pelourinho e gastronomia afro-brasileira única."
+        }
+      ]
+    },
+    {
+      "name": "Japão",
+      "timeZone": "Asia/Tokyo",
+      "cities": [
+        {
+          "name": "Tóquio",
+          "imageUrl": "https://images.unsplash.com/photo-1468276311594-df7cb65d8df6?q=80&w=1600&auto=format&fit=crop",
+          "description": "Shibuya Crossing, templos milenares e tecnologia de ponta."
+        },
+        {
+          "name": "Quioto",
+          "imageUrl": "https://images.unsplash.com/photo-1505069442588-7f6a9eef83e4?q=80&w=1600&auto=format&fit=crop",
+          "description": "Santuários xintoístas, templos zen e jardins deslumbrantes."
+        }
+      ]
+    }
+  ]
+}
   
